@@ -4,7 +4,15 @@
 
 ## Checklist for setting up
 
+### Capev2 Sandbox (Capev2 is recommended over Cuckoo)
+- [ ] Installation of Windows 10 x64
+- [ ] Install latest Python 3 x86
+- [ ] Install pywin32 inside the vm (required for dealing with Microsoft Office files)
+
+### Cuckoo Sandbox
 - [ ] Installation of Winows 7  x64
+
+### Checklist for both
 - [ ] Give the VM internet access for installing software and updates
 - [ ] Deactivate automatic updates for windows
 - [ ] Run updates of Windows if necessary
@@ -18,6 +26,7 @@
   - [ ] static IP configuration for that NIC
 - [ ] Create a snapshot for that vm in a state that should be used for analysis
 
+
 <br>
 
 ## Notes for Microsoft Office
@@ -28,7 +37,9 @@ In the security center of office, enable macros, VBA scripts, etc.
 ## Software Versions:
 Note that those Software Versions are tested in **my** setups
 
-- Windows 7 x64
+- Windows 10 x64 (Capev2 specific)
+
+- Windows 7 x64 (Cuckoo specific)
   - Microsoft Office 2010
   - Adobe Acrobat Reader 9.0
     - From version 10.0, Adobe introduced some sandboxing for opening PDF's where they inject a DDL at startup of the corresponding process. But that conflicts with the DDL injection of cuckoo at startup (I assume you don't deactivated it)
@@ -39,6 +50,8 @@ Note that those Software Versions are tested in **my** setups
   - Python 2 (latest version, 2.7.15 as time of writing)
   - Cuckoo Agent 0.8
     - There is 0.9 as a newer version available but also here, I had some trouble with it. So I stick with 0.8 at least to a new version of cuckoo 
+
+
 
 <br>
 
